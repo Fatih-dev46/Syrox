@@ -1,0 +1,5 @@
+?? (akash@kali)?[~/Desktop]
+??$
+
+std::cout << "?? (Fatih@Syrox)" << std::endl;
+std::cout << "??$"; std::cin >> girilenKomut;

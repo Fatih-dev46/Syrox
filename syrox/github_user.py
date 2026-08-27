@@ -25,7 +25,7 @@ while True:
         cizgi_cek()
         print(Fore.GREEN+f"User name: {data.get("name")}")
         print(Fore.GREEN+f"Followers: {data.get("followers")}")
-        print(Fore.GREEN+f"Repos: {data.get("repos")}")
+        print(Fore.GREEN+f"Repos: {data.get("public_repos")}")
         cizgi_cek()
         continue
     else:

@@ -3,7 +3,6 @@
 #include <string>
 #include <windows.h>
 
-
 void cmd(std::string user_name ,std::string bash1 ,std::string bash2){
     std::string cmd="/[cmd]";
     std::string cmd_commands;
@@ -14,15 +13,20 @@ void cmd(std::string user_name ,std::string bash1 ,std::string bash2){
         std::cin >> cmd_commands;
 
         if (cmd_commands == "help" || cmd_commands == "yardim")
-        {
-            std::cout << "[CMD COMMANDS]" << std::endl;
-            std::cout << "  ipconfig   -> Show local IP configuration" << std::endl;
-            std::cout << "  ping       -> Test connection to a host" << std::endl;
-            std::cout << "  netstat    -> List active network connections" << std::endl;
-            std::cout << "  nslookup   -> Find IP address of a domain" << std::endl;
-            std::cout << "  wifi_list  -> List saved Wi-Fi networks" << std::endl;
-            std::cout << "  exit      -> exit from cmd" << std::endl;
-        }
+     {
+      std::cout << "==========================" << std::endl;
+      std::cout << "      [CMD COMMANDS]      " << std::endl;
+      std::cout << "==========================" << std::endl;
+      std::cout << "ipconfig   -> Show local IP configuration" << std::endl;
+      std::cout << "ping       -> Test connection to a host" << std::endl;
+      std::cout << "netstat    -> List active network connections" << std::endl;
+      std::cout << "nslookup   -> Find IP address of a domain" << std::endl;
+      std::cout << "wifi_list  -> List saved Wi-Fi networks" << std::endl;
+      std::cout << "exit       -> exit from cmd" << std::endl;
+      std::cout << "harbrise   -> play harbrise" << std::endl;
+      std::cout << "discord    -> start discord" << std::endl;
+      std::cout << "kizilay    -> opens blood donation website" << std::endl;
+     }
         else if (cmd_commands == "ipconfig")
         {
             system("ipconfig");
@@ -35,7 +39,7 @@ void cmd(std::string user_name ,std::string bash1 ,std::string bash2){
         }
         else if (cmd_commands == "netstat")
         {
-            system("netstat");
+            system("start cmd /k netstat -an");
         }
         else if (cmd_commands == "nslookup")
         {
@@ -51,6 +55,19 @@ void cmd(std::string user_name ,std::string bash1 ,std::string bash2){
         {
             break;
         }
+        else if(cmd_commands == "harbrise")
+        {
+            system("start https://harbrise.netlify.app");
+        }  
+        else if (cmd_commands == "discord" || cmd_commands == "Discord")
+        {
+            system("syrox_programs/discord_syrox.exe");
+        }
+        else if (cmd_commands == "kizilay" || cmd_commands == "Kizilay")
+        {
+            system("start https://kizilay-kan-platformu.onrender.com/");
+        }
+        
         else
         {
             std::cout << "Something went wrong please use [help] or [yardim] command." << std::endl;
@@ -111,7 +128,7 @@ void calculator(){
             std::cin >> secondnumber;
             if (secondnumber==0)
             {
-              std::cout << "Warning you in divison you cant use 0 for second value!" << std::endl;
+              std::cout << "Warning you are in divison. You cant use 0 for second value!" << std::endl;
             }
             
             else
@@ -143,6 +160,7 @@ int main(){
     komutlar.push_back("cmd"); // 3
     komutlar.push_back("calculator"); // 4 
     komutlar.push_back("tools"); // 5
+    komutlar.push_back("bash"); //6
 
     
     
@@ -161,7 +179,8 @@ int main(){
             std::cout << "[Syrox] " << komutlar[2] << std::endl;
             std::cout << "[Syrox] " << komutlar[3] << std::endl;
             std::cout << "[Syrox] " << komutlar[4] << std::endl;
-            std::cout << "[Syrox] " << komutlar[5] << std::endl; 
+            std::cout << "[Syrox] " << komutlar[5] << std::endl;
+            std::cout << "[Syrox] " << komutlar[6] << std::endl; 
         }
         else if (girilenKomut==komutlar[1]) //temizle komutu
         {
@@ -192,7 +211,7 @@ int main(){
             std::cin >> girilenKomut;
             if (girilenKomut==tool_command[0])
             {
-                std::system("github_user.exe");
+                std::system("syrox/github_user.exe");
             }
             else if (girilenKomut==tool_command[1])
             {
@@ -201,14 +220,21 @@ int main(){
             else
             {
                 std::cout << "Something went wrong please try again." << std::endl;
+        
             }
+        }    
+        else if (girilenKomut == komutlar[6])
+        {
+            system("syrox/bash.exe");
         }
+        
+        
         else // uyarı komutu 
         {
             std::cout << "Something went wrong please use [help] command for more information." << std::endl;
         }
         
-    }
+    } 
     
     return 0;
 }

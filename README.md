@@ -1,5 +1,5 @@
 # 💻 Syrox OS
-
+The next update is coming in mid-2027
 [![Version](https://img.shields.io/badge/version-1.0.1-blue.svg)](https://github.com/Fatih-dev46/Syrox/releases)
 [![Language](https://img.shields.io/badge/language-C%2B%2B%20%7C%20Python-orange.svg)]()
 [![Platform](https://img.shields.io/badge/platform-Windows-lightgrey.svg)]()
